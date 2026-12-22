@@ -275,7 +275,7 @@ The data files are not stored in this repository: the dataset can be downloaded 
 - [x] Analysis plan: business question, hypotheses, variables, cleaning rules
 - [x] Baseline descriptive snapshot
 - [x] Data preparation and feature engineering (SQL)
-- [ ] Descriptive statistics, missingness analysis, wholesale threshold
+- [x] Descriptive statistics, missingness analysis, wholesale threshold
 - [ ] Hypothesis tests H1–H7
 - [ ] Cohort retention and CLV (H8, H9)
 - [ ] Power BI dashboard
